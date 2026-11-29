@@ -209,7 +209,7 @@ skills/
 ## 6. D2~D6 요약
 
 ### D2 `contract-services` — 기존 계약 규칙 이관 (active)
-`contractReview.js`의 RULES·CLAUSE_CHECKS·TOPIC_MENTION·ISSUE_TERMS·AUTHORITY_HINTS·조문 씨앗과 `verifiedRules.js`의 ARTICLE_EXPECTATIONS를 `contract.json`으로 옮겼다. 정규식은 공백 변환 없이 그대로 컴파일한다(`server/skills/contractSkill.js`). 옮기기 전후 결과는 샘플 문서와 합성 문장 89건에서 같았고(`scripts/checkContractMigration.mjs`), `test/contractReview.test.js`가 그대로 통과한다. 계약 검토 경로는 스킬 적용 방식과 무관하게 이 데이터를 쓴다.
+`contractReview.js`의 RULES·CLAUSE_CHECKS·TOPIC_MENTION·ISSUE_TERMS·AUTHORITY_HINTS·조문 씨앗과 `verifiedRules.js`의 ARTICLE_EXPECTATIONS를 `contract.json`으로 옮겼다. 정규식은 공백 변환 없이 그대로 컴파일한다(`server/skills/contractSkill.js`). 옮기기 전 코드 사본과 비교한 일회성 검증에서 샘플 문서와 합성 문장 89건의 결과가 같았고, `test/contractReview.test.js`가 그대로 통과한다. 계약 검토 경로는 스킬 적용 방식과 무관하게 이 데이터를 쓴다.
 
 ### D3 `privacy-processing` — 개인정보 처리현황 (행 단위)
 점검 9개를 표·CSV **행 단위**로 돈다: 민감정보 별도 동의(제23조), 주민등록번호 처리·암호화(제24조의2), 기한 없는 보관(제21조), 안전조치(제29조), 근거 없는 제3자 제공(제17조), 국외 이전(제28조의8, 검토 필요), 위탁 공개·관리(제26조), 영상정보처리기기 녹음(제25조 제5항), 포괄·간주 동의(제22조). 기존 행 범위 판정(`privacyCoverage.js`)은 그대로다.

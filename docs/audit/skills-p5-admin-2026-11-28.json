@@ -1,0 +1,996 @@
+{
+  "measuredAt": "2026-11-28T08:13:09.974Z",
+  "pipeline": "staged",
+  "provider": "ollama",
+  "model": "gemma4:e2b",
+  "lawOc": true,
+  "modelBudgets": "{\"ollama:gemma4:e2b\":{\"contextTokens\":40960,\"outputTokens\":8192,\"tokensPerChar\":{\"hangul\":0.75}}}",
+  "sectionBudgets": "{\"precedents\":12000,\"interpretations\":9000}",
+  "note": "효율·안정성 기준선. 법리 정확도 평가가 아니다.",
+  "summary": {
+    "runs": 1,
+    "completed": 1,
+    "parseFailures": 0,
+    "fallbacks": 0,
+    "medianWallMs": 580082,
+    "medianLlmWallMs": 534559,
+    "medianOutputTokens": 9884,
+    "medianInputTokens": 60847,
+    "llmCalls": 32
+  },
+  "rows": [
+    {
+      "id": "03",
+      "run": 1,
+      "preset": "admin_dispute",
+      "stage": "DONE",
+      "wallMs": 580082,
+      "collectMs": 8532,
+      "primaryLaw": "식품위생법",
+      "analysisDepth": "BASIC",
+      "analysisCoverage": {
+        "depth": "BASIC",
+        "label": "기본분석",
+        "claims": 52,
+        "assertedClaims": 1,
+        "supportedClaims": 1,
+        "pairs": 53,
+        "checkedPairs": 1,
+        "judgedElements": 52,
+        "skippedSkeletons": 37,
+        "deferredEvidence": 14
+      },
+      "reviewEngine": "LLM_STAGED",
+      "reviewStatus": "PARTIAL",
+      "isFallback": false,
+      "fallbackReason": null,
+      "counts": {
+        "issues": 5,
+        "legalBasis": 23,
+        "risks": 5,
+        "redlines": 0,
+        "opinionChars": 17232,
+        "draftChars": 30915
+      },
+      "gold": {
+        "violations": {
+          "found": 1,
+          "quotes": [
+            "I1/A15.E10: 사전통지서에 기재된 의견제출 기한은 통지서 수령일로부터 7일이었다."
+          ],
+          "expected": 0,
+          "matched": 0,
+          "missing": [],
+          "falsePositives": null
+        },
+        "citation": {
+          "recall": 25,
+          "precision": 13,
+          "mustCited": "1/1",
+          "missed": [
+            "식품위생법:37",
+            "식품위생법:75",
+            "식품위생법:81"
+          ]
+        },
+        "issueCoverage": {
+          "covered": 3,
+          "expected": 3,
+          "missing": []
+        },
+        "forbidden": [],
+        "judged": {
+          "issues": 5,
+          "judged": 5,
+          "rate": 1
+        },
+        "expertReviewed": null
+      },
+      "citationExistence": 43,
+      "citations": {
+        "measurable": true,
+        "precision": 13,
+        "recall": 25,
+        "cited": [
+          "식품위생법:82",
+          "행정절차법:21",
+          "식품위생법:81",
+          "행정절차법:22",
+          "행정기본법:10",
+          "식품위생법시행령:53",
+          "식품위생법시행령:24",
+          "식품위생법시행령:26"
+        ],
+        "hit": [
+          "식품위생법:82"
+        ],
+        "missed": [
+          "식품위생법:37",
+          "식품위생법:75",
+          "식품위생법:81"
+        ]
+      },
+      "inputBudget": null,
+      "omittedEvidence": null,
+      "reasoning": {
+        "issues": [
+          {
+            "id": "I1",
+            "question": "영업정지 처분의 사전통지 절차는 행정절차법상 적법한가?",
+            "conclusion": "CONDITIONAL",
+            "stageStatus": "OK_WITH_WARNINGS"
+          },
+          {
+            "id": "I2",
+            "question": "처분청이 청문 절차 없이 의견제출만으로 영업정지 처분을 진행한 것은 적법한가?",
+            "conclusion": "CONDITIONAL",
+            "stageStatus": "OK"
+          },
+          {
+            "id": "I3",
+            "question": "처분기준 적용 및 가중 처분의 적정성은 적정한가?",
+            "conclusion": "CONDITIONAL",
+            "stageStatus": "OK"
+          },
+          {
+            "id": "I4",
+            "question": "영업정지 처분에 갈음하여 과징금 부과가 가능한가?",
+            "conclusion": "CONDITIONAL",
+            "stageStatus": "OK"
+          },
+          {
+            "id": "I5",
+            "question": "위반사실 3(면적 변경 미신고)이 영업정지 사유에 병합될 수 있는가?",
+            "conclusion": "CONDITIONAL",
+            "stageStatus": "OK"
+          }
+        ],
+        "gaps": [
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "LEGAL_INTERPRETATION",
+            "route": "EXTERNAL_INQUIRY"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "FACT_UNKNOWN",
+            "route": "USER"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          },
+          {
+            "type": "COLLECTION_FAILURE",
+            "route": "RECOLLECT"
+          }
+        ],
+        "gate": "HUMAN_REVIEW_REQUIRED",
+        "reviewedIssues": 5,
+        "skippedIssues": 0,
+        "privacyRows": 0,
+        "privacyRowsReviewed": 0,
+        "judgedIssues": 5,
+        "linkedIssues": 5,
+        "facts": 1,
+        "factTopUp": null,
+        "statuteLinking": {
+          "linkedIssues": 4,
+          "addedArticles": 4,
+          "unlinkedIssues": []
+        },
+        "documentProfile": "DISPOSITION",
+        "escalationCandidates": 3,
+        "conditionalIssues": 5,
+        "rejectedIds": 0,
+        "warrants": [
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "SUPPORTED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED",
+          "NOT_CHECKED"
+        ],
+        "skills": {
+          "mode": "apply",
+          "digest": "9e735e37c2c2490c",
+          "applied": [
+            "admin-disposition@0.2.0",
+            "method-issue-framing@0.1.0"
+          ],
+          "shadow": [],
+          "checkCalls": 0,
+          "findings": [
+            "AD-01@D1:VIOLATION_RISK(숫자)",
+            "AD-02@D1:REVIEW_POINT"
+          ],
+          "shadowFindings": [],
+          "addedIssues": 0,
+          "linkedIssues": 2,
+          "elementTrees": 0,
+          "injected": 2,
+          "staleArticles": 0,
+          "verifiedArticles": 6
+        }
+      },
+      "ledger": {
+        "calls": [
+          {
+            "stage": "s1",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 7361,
+            "outputTokens": 502,
+            "prefillMs": 20448,
+            "decodeMs": 25492,
+            "loadMs": 12049,
+            "thinkingChars": 0,
+            "outputChars": 1159,
+            "wallMs": 58121,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 633,
+            "outputTokens": 178,
+            "prefillMs": 1711,
+            "decodeMs": 5770,
+            "loadMs": 34,
+            "thinkingChars": 0,
+            "outputChars": 433,
+            "wallMs": 7556,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 611,
+            "outputTokens": 157,
+            "prefillMs": 1497,
+            "decodeMs": 5442,
+            "loadMs": 28,
+            "thinkingChars": 0,
+            "outputChars": 430,
+            "wallMs": 6983,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 733,
+            "outputTokens": 121,
+            "prefillMs": 1678,
+            "decodeMs": 4664,
+            "loadMs": 32,
+            "thinkingChars": 0,
+            "outputChars": 256,
+            "wallMs": 6391,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 741,
+            "outputTokens": 244,
+            "prefillMs": 1927,
+            "decodeMs": 6935,
+            "loadMs": 34,
+            "thinkingChars": 0,
+            "outputChars": 563,
+            "wallMs": 8919,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 591,
+            "outputTokens": 62,
+            "prefillMs": 1417,
+            "decodeMs": 2243,
+            "loadMs": 27,
+            "thinkingChars": 0,
+            "outputChars": 168,
+            "wallMs": 3704,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 901,
+            "outputTokens": 296,
+            "prefillMs": 1935,
+            "decodeMs": 8954,
+            "loadMs": 31,
+            "thinkingChars": 0,
+            "outputChars": 567,
+            "wallMs": 10931,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 711,
+            "outputTokens": 247,
+            "prefillMs": 1644,
+            "decodeMs": 7187,
+            "loadMs": 33,
+            "thinkingChars": 0,
+            "outputChars": 567,
+            "wallMs": 8882,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 891,
+            "outputTokens": 89,
+            "prefillMs": 2171,
+            "decodeMs": 2968,
+            "loadMs": 25,
+            "thinkingChars": 0,
+            "outputChars": 207,
+            "wallMs": 5181,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 784,
+            "outputTokens": 109,
+            "prefillMs": 1720,
+            "decodeMs": 3426,
+            "loadMs": 35,
+            "thinkingChars": 0,
+            "outputChars": 238,
+            "wallMs": 5207,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 532,
+            "outputTokens": 69,
+            "prefillMs": 1286,
+            "decodeMs": 2253,
+            "loadMs": 29,
+            "thinkingChars": 0,
+            "outputChars": 176,
+            "wallMs": 3586,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 682,
+            "outputTokens": 81,
+            "prefillMs": 1557,
+            "decodeMs": 2573,
+            "loadMs": 27,
+            "thinkingChars": 0,
+            "outputChars": 198,
+            "wallMs": 4172,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 600,
+            "outputTokens": 178,
+            "prefillMs": 1505,
+            "decodeMs": 5808,
+            "loadMs": 27,
+            "thinkingChars": 0,
+            "outputChars": 415,
+            "wallMs": 7356,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 637,
+            "outputTokens": 87,
+            "prefillMs": 1371,
+            "decodeMs": 3187,
+            "loadMs": 29,
+            "thinkingChars": 0,
+            "outputChars": 224,
+            "wallMs": 4607,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 678,
+            "outputTokens": 215,
+            "prefillMs": 1635,
+            "decodeMs": 6136,
+            "loadMs": 31,
+            "thinkingChars": 0,
+            "outputChars": 555,
+            "wallMs": 7829,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 742,
+            "outputTokens": 323,
+            "prefillMs": 1654,
+            "decodeMs": 8913,
+            "loadMs": 30,
+            "thinkingChars": 0,
+            "outputChars": 706,
+            "wallMs": 10631,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 625,
+            "outputTokens": 109,
+            "prefillMs": 1341,
+            "decodeMs": 3333,
+            "loadMs": 29,
+            "thinkingChars": 0,
+            "outputChars": 240,
+            "wallMs": 4718,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 532,
+            "outputTokens": 64,
+            "prefillMs": 1344,
+            "decodeMs": 2632,
+            "loadMs": 35,
+            "thinkingChars": 0,
+            "outputChars": 179,
+            "wallMs": 4027,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 661,
+            "outputTokens": 172,
+            "prefillMs": 1624,
+            "decodeMs": 5341,
+            "loadMs": 23,
+            "thinkingChars": 0,
+            "outputChars": 454,
+            "wallMs": 7003,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 689,
+            "outputTokens": 57,
+            "prefillMs": 1696,
+            "decodeMs": 2197,
+            "loadMs": 36,
+            "thinkingChars": 0,
+            "outputChars": 157,
+            "wallMs": 3951,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 639,
+            "outputTokens": 175,
+            "prefillMs": 1362,
+            "decodeMs": 4815,
+            "loadMs": 31,
+            "thinkingChars": 0,
+            "outputChars": 380,
+            "wallMs": 6230,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s4:I1",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 5105,
+            "outputTokens": 926,
+            "prefillMs": 12813,
+            "decodeMs": 34838,
+            "loadMs": 30,
+            "thinkingChars": 0,
+            "outputChars": 1815,
+            "wallMs": 47741,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s4:I1:part:2:1",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 4558,
+            "outputTokens": 125,
+            "prefillMs": 11171,
+            "decodeMs": 4873,
+            "loadMs": 29,
+            "thinkingChars": 0,
+            "outputChars": 267,
+            "wallMs": 16102,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s4:I2",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 4586,
+            "outputTokens": 814,
+            "prefillMs": 11401,
+            "decodeMs": 30310,
+            "loadMs": 34,
+            "thinkingChars": 0,
+            "outputChars": 1797,
+            "wallMs": 41779,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s4:I2:part:2:1",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 4454,
+            "outputTokens": 530,
+            "prefillMs": 12266,
+            "decodeMs": 25398,
+            "loadMs": 32,
+            "thinkingChars": 0,
+            "outputChars": 1187,
+            "wallMs": 37734,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s4:I3",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 4151,
+            "outputTokens": 912,
+            "prefillMs": 13003,
+            "decodeMs": 40501,
+            "loadMs": 31,
+            "thinkingChars": 0,
+            "outputChars": 1916,
+            "wallMs": 53573,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s4:I3:part:2:1",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 3555,
+            "outputTokens": 268,
+            "prefillMs": 8526,
+            "decodeMs": 9268,
+            "loadMs": 33,
+            "thinkingChars": 0,
+            "outputChars": 538,
+            "wallMs": 17852,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s4:I4",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 4312,
+            "outputTokens": 912,
+            "prefillMs": 10418,
+            "decodeMs": 32161,
+            "loadMs": 27,
+            "thinkingChars": 0,
+            "outputChars": 1918,
+            "wallMs": 42646,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s4:I4:part:2:1",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 3854,
+            "outputTokens": 252,
+            "prefillMs": 9215,
+            "decodeMs": 9511,
+            "loadMs": 30,
+            "thinkingChars": 0,
+            "outputChars": 501,
+            "wallMs": 18781,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s4:I5",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 3529,
+            "outputTokens": 844,
+            "prefillMs": 8750,
+            "decodeMs": 29177,
+            "loadMs": 40,
+            "thinkingChars": 0,
+            "outputChars": 1856,
+            "wallMs": 38036,
+            "prefixCacheLikely": false
+          },
+          {
+            "stage": "s6",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 346,
+            "outputTokens": 7,
+            "prefillMs": 782,
+            "decodeMs": 164,
+            "loadMs": 34,
+            "thinkingChars": 0,
+            "outputChars": 20,
+            "wallMs": 1013,
+            "prefixCacheLikely": null
+          },
+          {
+            "stage": "s5",
+            "provider": "ollama",
+            "model": "gemma4:e2b",
+            "think": false,
+            "schema": true,
+            "ok": true,
+            "truncated": false,
+            "inputTokens": 1423,
+            "outputTokens": 759,
+            "prefillMs": 2949,
+            "decodeMs": 30289,
+            "loadMs": 28,
+            "thinkingChars": 0,
+            "outputChars": 1473,
+            "wallMs": 33317,
+            "prefixCacheLikely": false
+          }
+        ],
+        "totals": {
+          "calls": 32,
+          "failed": 0,
+          "inputTokens": 60847,
+          "outputTokens": 9884,
+          "prefillMs": 153817,
+          "decodeMs": 366759,
+          "wallMs": 534559,
+          "prefixCacheHits": 0
+        }
+      }
+    }
+  ]
+}
